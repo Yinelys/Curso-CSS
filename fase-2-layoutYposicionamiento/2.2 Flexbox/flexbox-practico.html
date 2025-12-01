@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox - Sistema de Layout Moderno</title>
+    <link rel="stylesheet" href="flexbox-practico.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Flexbox - Layout Moderno</h1>
+        <p>Alineación, distribución y ordenamiento inteligente</p>
+    </header>
+
+    <main class="contenedor">
+        <!-- EJERCICIO 1: CONCEPTOS BÁSICOS -->
+         <section class="ejercicio">
+            <h2>Ejercicio 1: Conceptos Básicos</h2>
+
+            <div class="explicacion">
+                <p><strong>Contenedor Flex</strong> → Elemento padre con <code>display: flex</code></p>
+                <p><strong>Items Flex</strong> → Elementos hijos que se adaptan</p>
+            </div>
+
+            <div class="contenedor-flex basico">
+                <div class="item-flex">1</div>
+                <div class="item-flex">2</div>
+                <div class="item-flex">3</div>
+                <div class="item-flex">4</div>
+            </div>
+         </section>
+
+         <!-- EJERCICIO 2: JUSTIFY-CONTENT -->
+          <section class="ejercicio">
+            <h2>Ejercicio 2: Justify-Content (Alineación Horizontal)</h2>
+
+            <div class="explicacion">
+                <p>Controla cómo se distribuyen los items en el eje principal (horizontal por defecto)</p>
+            </div>
+
+            <div class="flex-demo">
+                <h3>flex-start (por defecto)</h3>
+                    <div class="contenedor-flex justify-start">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+
+                    <h3>center</h3>
+                    <div class="contenedor-flex justify-center">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+
+                    <h3>space-between</h3>
+                    <div class="contenedor-flex justify-between">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+
+                    <h3>space-around</h3>
+                    <div class="contenedor-flex justify-around">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+            </div>
+          </section>
+
+          <!-- EJERCICIO 3: ALIGN-ITEMS -->
+           <section class="ejercicio">
+            <h2>Ejercicio 3: Align-Items (Alineación Vertical)</h2>
+            
+            <div class="explicacion">
+                <p>Controla la alineación en el eje cruzado (vertical por defecto)</p>
+            </div>
+
+            <div class="flex-demo alto">
+                <h3>stretch (por defecto)</h3>
+                <div class="contenedor-flex align-stretch">
+                    <div class="item-flex">1</div>
+                    <div class="item-flex">2</div>
+                    <div class="item-flex">3</div>
+                </div>
+
+                <h3>center</h3>
+                <div class="contenedor-flex align-center">
+                    <div class="item-flex">1</div>
+                    <div class="item-flex">2</div>
+                    <div class="item-flex">3</div>
+                </div>
+
+                <h3>flex-start</h3>
+                <div class="contenedor-flex align-start">
+                    <div class="item-flex">1</div>
+                    <div class="item-flex">2</div>
+                    <div class="item-flex">3</div>
+                </div>
+            </div>
+        </section>
+
+           <!-- EJERCICIO 4: FLEX DIRECTION -->
+            <section class="ejercicio">
+                <h2>Ejercicio 4: Flex Direction (Dirección)</h2>
+
+                <div class="explicacion">
+                    <p>Define la Dirección del eje principal</p>
+                </div>
+
+                <div class="flex-demo">
+                    <h3>row (por defecto)</h3>
+                    <div class="contenedor-flex direction-row">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+
+                    <h3>column</h3>
+                    <div class="contenedor-flex direction-column">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+
+                    <h3>row-reverse</h3>
+                    <div class="contenedor-flex direction-row-reverse">
+                        <div class="item-flex">1</div>
+                        <div class="item-flex">2</div>
+                        <div class="item-flex">3</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EJERCICIO 5: APLICACIÓN PRÁCTICA -->
+             <section class="ejercicio">
+                <h2>Ejercicio 5: Aplicación Práctica - Header Moderno</h2>
+
+                <div class="explicacion">
+                    <p>Creando componentes reales con Flexbox</p>
+                </div>
+
+                <div class="header-real">
+                    <div class="logo">MiSitio</div>
+
+                    <nav class="navegacion">
+                        <a href="#" class="nav-link">Inicio</a>
+                        <a href="#" class="nav-link">Productos</a>
+                        <a href="#" class="nav-link">Servicios</a>
+                        <a href="#" class="nav-link">Contacto</a>
+                    </nav>
+
+                    <div class="acciones">
+                        <button class="btn-login">Iniciar Sesión</button>
+                        <button class="btn-registro">Registrarse</button>
+                    </div>
+                </div>
+
+                <div class="galeria-flex">
+                    <div class="card-producto">
+                        <div class="card-imagen">📱</div>
+                        <h3>iPhone 15 Pro</h3>
+                        <p>El mejor smartphone del mercado</p>
+                        <div class="card-precio">$999.99</div>
+                        <button class="card-boton">Comprar</button>
+                    </div>
+
+                    <div class="card-producto">
+                        <div class="card-imagen">💻</div>
+                        <h3>MacBook Air</h3>
+                        <p>Ligero, potente y elegante</p>
+                        <div class="card-precio">$1,199.99</div>
+                        <button class="card-boton">Comprar</button>
+                    </div>
+
+                    <div class="card-producto">
+                        <div class="card-imagen">⌚</div>
+                        <h3>Apple Watch</h3>
+                        <p>Tu salud en tu muñeca</p>
+                        <div class="card-precio">$399.99</div>
+                        <button class="card-boton">Comprar</button>
+                    </div>
+                </div>
+             </section>
+    </main>
+</body>
+</html>

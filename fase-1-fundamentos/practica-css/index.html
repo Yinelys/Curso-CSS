@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Selectores CSS - Ejercicio 5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header con ID -->
+    <header id="main-header">
+        <h1>Mi Sitio Web Personal</h1>
+    </header>
+
+    <!-- Navegación con ID -->
+     <nav id="menu-principal">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Acerca de</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+     </nav>
+
+     <!-- Contenido principal -->
+      <section id="contenido-principal">
+        <!-- Artículos con clases -->
+         <article class="articulo">
+            <h2>Mi primer artículo</h2>
+            <p>Este es el contenido de mi primer artículo. Estoy aprendiendo CSS y es muy interesante.</p>
+            <p class="importante">Este párrafo es importante dentro del artículo.</p>
+         </article>
+
+        <article class="articulo destacado">
+            <h2>Artículo Destacado</h2>
+            <p>Este artículo está destacado porque contiene información muy relevante.</p>
+            <p>Más contenido del artículo destacado...</p>
+        </article>
+
+        <!-- Sección de servicios -->
+         <div class="servicios">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicio">
+                <h3>Diseño Web</h3>
+                <p>Creación de sitios web modernos y responsive.</p>
+            </div>
+            <div class="servicio importante">
+                <h3>Desarrollo CSS</h3>
+                <p>Estilos avanzados y animaciones.</p>
+            </div>
+         </div>
+      </section>
+
+      <!-- Tarjeta de perfil (Ejercicio Final) -->
+       <div id="tarjeta-perfil" class="tarjeta">
+        <img class="foto-perfil" src="/img/gojo.jpg" alt="Foto de perfil">
+        <h2 class="nombre">Yinelys Gittens</h2>
+        <p class="titulo">Desarrolladora Frontend</p>
+        <p class="descripcion">Apasionada por el CSS y la creación de interfaces hermosas. Me encanta aprender nuevos frameworks y técnicas de diseño.</p>
+        <div class="habilidades">
+            <span class="habilidad">HTML</span>
+            <span class="habilidad">CSS</span>
+            <span class="habilidad destacada">JavaScript</span>
+            <span class="habilidad">React</span>
+        </div>
+        <button id="boton-contacto" class="boton">Contactar</button>
+       </div>
+
+       <!-- Footer con ID -->
+        <footer id="pie-pagina">
+            <p>&copy; 2024 Mi Sitio Web - Todos los derechos reservados</p>
+            <p class="importante">Síguenos en nuestras redes sociales</p>
+        </footer>
+    
+</body>
+</html>

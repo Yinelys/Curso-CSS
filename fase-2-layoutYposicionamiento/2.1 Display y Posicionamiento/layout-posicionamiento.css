@@ -1,0 +1,292 @@
+/* ===== ESTILOS GENERALES ===== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    padding: 20px;
+    min-height: 150vh; /* Para poder hacer scroll y ver fixed */
+}
+
+.header{
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+}
+
+.contenedor{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ejercicio{
+    background: white;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.ejercicio h2{
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.explicacion{
+    background-color: #e8f4f8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3498db;
+    border-radius: 5px;
+}
+
+/* ===== EJERCICIO 1: DISPLAY ===== */
+.Display-container h3{
+    color: #e74c3c;
+    margin:25px 0 15px 0;
+}
+
+.bloque-ejemplo{
+    display: block;
+    background-color: #3498db;
+    color: white;
+    padding: 15px;
+    margin: 5px 0;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.Inline-ejemplo{
+    display: inline;
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 3px;
+}
+
+.Inline-Block-ejemplo{
+    display: inline-block;
+    background-color: #2ecc71;
+    color: white;
+    padding: 15px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    width: 150px;
+    text-align: center;
+}
+
+/* ===== EJERCICIO 2: POSITION RELATIVE ===== */
+.Relative-container{
+    background-color: #ecf0f1;
+    padding: 30px;
+    border-radius: 8px;
+    position: relative;
+    min-height: 200px;
+}
+
+.caja{
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.caja-normal{
+    background-color: #3498db;
+    color: white;
+}
+
+.caja-relative{
+    background-color: #e74c3c;
+    color: white;
+    position: relative;
+    top: 20px;
+    left: 30px;
+}
+
+/* ===== EJERCICIO 3: POSITION ABSOLUTE ===== */
+.absolute-container{
+    background-color: #34495e;
+    color: white;
+    padding: 40;
+    border-radius: 8px;
+    position: relative; /* ¡IMPORTANTE! Para que absolute funcione */
+    min-height: 150px;
+}
+
+.caja-absolute{
+    background-color: #f39c12;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* ===== EJERCICIO 4: POSITION FIXED ===== */
+.fixed-container{
+    background-color: #9b59b6;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    position: relative;
+    min-height: 120px;
+}
+
+.caja-fixed{
+    background-color: #e74c3c;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 25px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* ===== EJERCICIO 5: Z-INDEX ===== */
+.zindex-container{
+    background-color: #bdc3c7;
+    padding: 50px;
+    border-radius: 8px;
+    position:relative;
+    min-height: 200px;
+}
+
+.capa{
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    position: absolute;
+    width: 200px;
+}
+
+.capa-1{
+    background-color: #3498db;
+    color: white;
+    top: 20px;
+    left:20px;
+    z-index: 1;
+}
+
+.capa-2{
+    background-color: #e74c3c;
+    color:white;
+    top: 60px;
+    left:60px;
+    z-index: 2;
+}
+
+.capa-3{
+    background-color: #e74c3c;
+    color:white;
+    top: 40px;
+    left:40px;
+    z-index: 3;
+}
+
+/* ===== EJERCICIO 6: APLICACIÓN PRÁCTICA ===== */
+.productos-reales{
+    display:flex;
+    gap:30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.producto-card{
+    position: relative; /* CONTENEDOR PARA ELEMENTOS ABSOLUTE */
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border-radius: 1px solid #e0e0e0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.producto-imagen{
+    width: 100%;           /* Ocupa todo el ancho disponible */
+    height: 180px;         /* Altura fija */
+    object-fit: contain; /* IMAGEN COMPLETA sin recortar */
+    object-position: center;
+    margin-bottom: 15px;   /* Separación con el título */
+    border-radius: 6px;    /* Esquinas ligeramente redondeadas */
+    display: block;        /* Elimina espacio extra debajo */
+    background-color: #f8f9fa;
+    border: 1px solid #eee;
+}
+
+.producto-card{
+    position: relative; /* CONTENEDOR PARA ELEMENTOS ABSOLUTE */
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    text-align:center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.badge-nuevo, .badge-oferta{
+    position: absolute; /* POSICIONAMIENTO ABSOLUTO */
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 10; /* POR ENCIMA DE LA IMAGEN */
+}
+
+.badge-nuevo{
+    background-color: #2ecc71;
+    color: white;
+}
+
+.badge-oferta{
+    background-color: #e74c3c;
+    color: white;
+}
+
+.producto-card h3{
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.precio{
+    font-size: 1.4em;
+    font-weight: bold;
+    color:#e74c3c;
+    margin-bottom: 15px;
+}
+
+.precio-antiguo{
+    font-size: 0.8em;
+    color: #7f8c8d;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+.btn-comprar{
+    background-color: #3498db;
+    color: white;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%
+}

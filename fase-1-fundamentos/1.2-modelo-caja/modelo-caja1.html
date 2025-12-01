@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1 - Margin vs Padding</title>
+    <link rel="stylesheet" href="modelo-caja.css">
+</head>
+<body>
+    <h1>Ejercicio 1: Margin vs Padding</h1>
+
+     <div class="explicacion">
+        <h2>¿Margin o Padding?</h2>
+        <p><strong>Margin</strong> = Espacio EXTERIOR (fuera del borde)</p>
+        <p><strong>Padding</strong> = Espacio INTERIOR (dentro del borde)</p>
+    </div>
+
+    <div class="caja caja-normal">
+        caja normal
+    </div>
+
+    <div class="caja caja-margin">
+        caja con MARGIN (30px)
+    </div>
+
+    <div class="caja caja-padding">
+        Caja con PADDING (30px)
+    </div>
+
+    <div class="caja caja-ambos">
+        Caja con MARGIN y PADDING
+    </div>
+
+    <!-- EJERCICIO 2: BOX-SIZING -->
+     <section class="ejercicio">
+        <h2>Ejercicio 2: Box-Sizing - content-box vs border-box</h2>
+
+        <div class="explicacion-box">
+            <p>
+                <strong>content-box</strong> (por defecto): El width NO incluye padding ni border
+            </p>
+
+            <p>
+                <strong>border-box</strong> (recomendado): El width SÍ incluye padding y border
+            </p>
+        </div>
+
+        <div class="comparacion">
+            <div class="caja-content">
+                <h3>content-box</h3>
+                <p>width: 300px</p>
+                <p>+ padding: 20px</p>
+                <p>+ border: 5px</p>
+                <p class="total">= 350px real</p>
+            </div>
+
+            <div class="caja-border">
+                <h3>border-box</h3>
+                <p>width: 300px</p>
+                <p>+ padding: 20px</p>
+                <p>+ border: 5px</p>
+                <p class="total">= 300px real</p>
+            </div>
+        </div>
+     </section>
+
+     <!-- EJERCICIO 3: MARGIN COLLAPSE -->
+      <section class="ejercicio">
+        <h2>Ejercicio 3: Margin Collapse (Colapso de Márgenes)</h2>
+
+        <div class="explicacion-collapse"> 
+            <p><strong>Los márgenes verticales se colapsan</strong>: cuando dos elementos tienen margin vertical, solo el mayor se aplica.</p>
+        </div>
+
+        <div class="contenedor-collapse">
+            <div class="bloque-arriba">
+                Bloque arriba<br>
+                margin-bottom: 40px
+            </div>
+
+            <div class="bloque-abajo">
+                Bloque abajo<br>
+                margin-top:30px
+            </div>
+
+            <div class="resultado-collapse">
+                <p>El espacio entre bloques es: <strong>40px</strong> (no 70px)</p>
+                <p>¡El margin más grande gana!</p>
+            </div>
+        </div>
+      </section>
+
+    <!-- EJERCICIO 4: TARJETA DE PRODUCTO -->
+     <section class="ejercicio">
+        <h2>Ejercicio 4: Tarjeta de Producto (Aplicando todo)</h2>
+
+        <div class="explicacion-tarjeta">
+            <p>Aplicando: <strong>Margin + Padding + Border +Box-Sizing</strong></p>
+        
+        </div>
+
+        <!-- CONTENEDOR PRINCIPAL FUERA DE LA EXPLICACIÓN -->
+         <div class="contenedor-tarjetas">
+
+        <div class="tarjeta-producto">
+            <img src="/img/Apple-iPhone-15-Pink.webp" alt="iPhone" class="producto-imagen">
+            <h3>iPhone 15 Pro</h3>
+            <p style="text-align:justify;">El mejor smartphone con cámara profesional y pantalla Super Retina XDR.</p>
+            <div class="producto-precio">$999.99</div>
+            <button class="boton-comprar">Añadir al Carrito</button>
+        </div>
+
+        <div class="tarjeta-producto oferta">
+            <img src="/img/mcAir.jpg" alt="MacBook" class="producto-imagen">
+            <h3>MacBook Air</h3>
+            <p style="text-align:justify;">Laptop ultradelgada con chip M2 y batería para todo el día.</p>
+            <div class="producto-precio">$1,199.99</div>
+            <button class="boton-comprar">Añadir al Carrito</button>
+        </div>
+        </div>
+
+     </section>
+
+</body>
+</html>

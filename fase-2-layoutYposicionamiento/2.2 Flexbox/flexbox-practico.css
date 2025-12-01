@@ -1,0 +1,277 @@
+/* ===== ESTILOS GENERALES ===== */
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:'Arial', sans-serif;
+    line-height: 1.6;
+    color:#333;
+    background-color: #f8f9fa;
+    padding:20px;
+}
+
+header{
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+}
+
+.contenedor{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ejercicio{
+    background: white;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.ejercicio h2{
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+.explicacion{
+    background-color: #e8f4f8;
+    padding:15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3498db;
+    border-radius: 5px
+}
+
+.explicacion code{
+    background: #2c3e50;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+/* ===== CONTENEDORES FLEX BASE ===== */
+.contenedor-flex{
+    display:flex;
+    background-color: #ecf0f1;
+    padding:15px;
+    border-radius:8px;
+    border: 2px dashed #bdc3c7;
+}
+
+.item-flex{
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color:white;
+    padding: 20px;
+    margin:5px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    min-width: 60px;
+}
+
+/* ===== EJERCICIO 1: BÁSICO ===== */
+.basico{
+    justify-content: flex-start;
+}
+
+/* ===== EJERCICIO 2: JUSTIFY-CONTENT ===== */
+.flex-demo h3{
+    color:#e74c3c;
+    margin: 20px 0 10px 0;
+    font-size: 1.1em;
+}
+
+.justify-start {justify-content: flex-start;}
+.justify-center{ justify-content: center;}
+.justify-between{ justify-content: space-between;}
+.justify-around { justify-content: space-around;}
+
+/* ===== EJERCICIO 3: ALIGN-ITEMS ===== */
+.flex-demo.alto .contenedor-flex{
+    height: 120px; 
+}
+
+.contenedor-flex.align-stretch{ align-items: stretch;
+background-color: #ffeaa7;
+}
+
+.contenedor-flex.align-center{ align-items: center;
+background-color: #a29bfe;
+}
+.contenedor-flex.align-start{ align-items: flex-start;
+background-color: #fd79a8;
+}
+
+.flex-demo.alto .item-flex{
+    height: auto; /* Para que stretch funcione */
+}
+
+/* ===== EJERCICIO 4: FLEX DIRECTION ===== */
+.direction-row{ flex-direction: row;}
+.direction-column{ flex-direction: column;}
+.direction-row-reverse { flex-direction: row-reverse;}
+
+.direction-column .item-flex{
+    margin: 5px 0;
+}
+
+/* ===== EJERCICIO 5: APLICACIÓN PRÁCTICA ===== */
+.header-real{
+    display:flex;
+    justify-items: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px; 
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color:#2c3e50;
+    margin-right: 20px;
+}
+
+.navegacion{
+    display:flex;
+    gap: 30px;
+    margin-right: 20px;
+    justify-content: center;
+    width: 100%;
+}
+
+.nav-link{
+    text-decoration: none;
+    color:#34495e;
+    font-weight:500;
+    transition: color 0.3s;
+    padding: 8px 0;
+    position: relative;
+    
+}
+
+.nav-link:hover{
+    color:#3498db;
+}
+
+.nav-link::after{
+    content: '';
+    position: absolute;
+    bottom:0;
+    left:0;
+    width: 0;
+    height: 2px;
+    background: #3498db;
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after{
+    width: 100%;
+}
+
+.acciones{
+    display: flex;
+    gap:15px;
+    
+}
+
+.btn-login, .btn-registro{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-login{
+    background: transparent;
+    color:#3498db;
+    border: 2px solid #3498db;
+}
+
+.btn-login:hover{
+    background: #3498db;
+    color: white;
+}
+
+.btn-registro{
+    background: #2ecc71;
+    color:white;
+}
+
+.btn-registro:hover{
+    background: #27ae60;
+}
+
+/* Galería de productos con Flexbox */
+.galeria-flex{
+    display:flex;
+    gap: 20px;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+
+.card-producto{
+    flex:1;
+    min-width: 250px;
+    max-width: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-imagen{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.card-producto h3{
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.card-producto p{
+    color: #7f8c8d;
+    margin-bottom: 15px;
+    flex-grow:1;
+}
+
+.card-precio{
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 15px;
+}
+
+.card-boton{
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.card-boton:hover{
+    background: #2980b9;
+}

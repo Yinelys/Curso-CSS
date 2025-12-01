@@ -1,0 +1,44 @@
+/* Selector de ID para el header */
+#main-header{
+    background-color: #2c3e50;
+    color: white;
+    padding:20px;
+    text-align: center;
+}
+
+/* Selector de ID para el menú */
+#menu-principal{
+    background-color: #34495e;
+    padding: 10px;
+}
+
+#menu-principal ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#menu-principal li{
+    display: inline;
+    margin-right: 20 px;
+}
+
+#menu-principal a{
+    color: white;
+    text-decoration: none;
+}
+
+/* Selector de ID para el contenido */
+#contenido-principal{
+    padding: 20px;
+    background-color: #ecf0f1;
+    min-height: 400px;
+}
+
+/* Selector de ID para el footer */
+#pie-pagina {
+    background-color: #2c3e50;
+    color:white;
+    text-align: center;
+    padding: 20px;
+}

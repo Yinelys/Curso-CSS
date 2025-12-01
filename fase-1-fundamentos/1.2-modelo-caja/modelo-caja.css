@@ -1,0 +1,211 @@
+/* ESTILOS GENERALES */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+.explicacion{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-left: 4px solid #3498db;
+    border-radius: 5px;
+}
+
+.explicacion h2{
+    color: #3498db;
+    margin-top: 0;
+}
+
+/* ===== EJERCICIO 2: BOX-SIZING ===== */
+.explicacion-box{
+    background-color: #e8f4f8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3498db;
+}
+
+.comparacion {
+    display: flex;
+    gap: 20px;
+}
+
+.caja-content, .caja-border{
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    border: 5px solid;
+    background-color: white;
+
+}
+
+.caja-content{
+    border-color: #e74c3c;
+    background-color: #ffebee;
+    /* POR DEFECTO: box-sizing: content-box */
+}
+
+.caja-border{
+    border-color: #27ae60;
+    background-color: #e8f5e8;
+    box-sizing: border-box; /* ¡MAGIA! */
+}
+
+.caja-content h3, .caja-border h3{
+    color: #2c3e50;
+    margin-top: 0;
+    text-align: center;
+}
+
+.caja-content p, .caja-border p{
+    margin: 8px 0;
+    color: #34495e;
+}
+
+.caja-content .total{ /* tuve que colocarlo asi porque no le estaba aplicando el estilo a la clase .total */
+    font-weight: bold;
+    color: #c0392b;
+    margin-top: 20px !important;
+}
+
+.caja-border .total{
+    color:  #27ae60;
+}
+
+/* ===== EJERCICIO 3: MARGIN COLLAPSE ===== */
+.explicacion-collapse{
+    background-color: #fff3cd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left:4px solid #ffc107;
+}
+
+.contenedor-collapse{
+    background-color: #f8f9fa;
+    padding: 20px;
+    border: 2px dashed #6c757d;
+}
+
+.bloque-arriba{
+    background-color: #3498db;
+    color: white;
+    padding: 25px;
+    margin-bottom: 40px; /* ← 40px hacia abajo */
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid #2980b9;
+}
+
+.bloque-abajo {
+    background-color: #e74c3c;
+    color: white;
+    padding: 25px;
+    margin-top: 30px; /* ← 30px hacia arriba */
+    text-align:center;
+    font-weight: bold;
+    border: 2px solid #c0392b;
+}
+
+.resultado-collapse{
+    background-color: #d4edda;
+    padding: 15px;
+    margin-top: 20px;
+    border-left: 4px solid #28a745;
+    text-align: center;
+}
+
+/* ===== EJERCICIO 4: TARJETA DE PRODUCTO ===== */
+.explicacion-tarjeta{
+    background-color: #e8f4f8;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3498db;
+}
+
+.contenedor-tarjetas{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap:wrap;
+}
+
+.tarjeta-producto {
+    width: 280px;
+    border: 1px solid #ddd;
+    padding: 20px;
+    background-color: white;
+    box-sizing: border-box; /* ¡RECORDATORIO DE BOX-SIZING! */
+    margin-bottom: 20px; /* MARGIN para separar de otros elementos */
+
+     /* ALINEACIÓN PERFECTA */
+     display: flex;
+     flex-direction: column;
+     height: 480px; /* Misma altura para todas */
+}
+
+.tarjeta-producto.oferta{
+    border: 2px solid #e74c3c;
+    background-color: #fff5f5;
+}
+
+.producto-imagen{
+    width: 100%;           /* Ocupa todo el ancho disponible */
+    height: 180px;         /* Altura fija */
+    object-fit: contain; /* IMAGEN COMPLETA sin recortar */
+    object-position: center;
+    margin-bottom: 15px;   /* Separación con el título */
+    border-radius: 6px;    /* Esquinas ligeramente redondeadas */
+    display: block;        /* Elimina espacio extra debajo */
+    background-color: #f8f9fa;
+    border: 1px solid #eee;
+}
+
+.tarjeta-producto h3{
+    color: #2c3e50;
+    margin: 0 0 10px 0; /* MARGIN: 0 arriba, 0 derecha, 10px abajo, 0 izquierda */
+    text-align:center;
+    font-size: 1.3em;
+}
+
+.tarjeta-producto p{
+    color: #7f8c8d;
+    margin: 0 0 15px 0; /* MARGIN para separar párrafos */
+    line-height: 1.5;
+    text-align: center;
+    font-size: 1em;
+    flex-grow: 1; /* Ocupa espacio disponible */
+}
+
+.producto-precio{
+    color: #e74c3c;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 15px; /* MARGIN para separar del botón */
+    text-align: center;
+}
+
+.boton-comprar{
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px; /* PADDING interno del botón */
+    width: 100%;
+    font-size: 1em;
+    cursor:pointer;
+    box-sizing: border-box; /* BOX-SIZING también en botones */
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    margin-top: auto; /* EMPUJA EL BOTÓN AL FONDO */
+}
+
+.boton-comprar:hover{
+    background-color: #2980b9;
+}

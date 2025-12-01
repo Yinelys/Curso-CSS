@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal de Login/Registro</title>
+    <link rel="stylesheet" href="componentes.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Modal de Login/Registro</h1>
+        <p>Ejemplo práctico de position: fixed y z-index para modales</p>
+
+        <button class="btn btn-primary" onclick="abrirModal()">
+            🔓 Abrir Modal de Login
+        </button>
+    </div>
+
+    <!-- Modal -->
+     <div id="modalBackdrop" class="modal-backdrop">
+        <div class="modal-contenido">
+            <button class="modal-cerrar" onclick="cerrarModal()">x</button>
+
+            <div class="modal-header">
+                <h2>Iniciar Sesión</h2>
+            </div>
+
+            <div class="modal-body">
+                <form class="form-login">
+                    <div class="input-group">
+                        <label>Email:</label>
+                        <input type="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Contraseña:</label>
+                        <input type="password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        Iniciar Sesión
+                    </button>
+                </form>
+                <div class="modal-footer">
+                    <p>¿No tienes cuenta? <a href="#" class="link">Regístrate aquí</a></p>
+                </div>
+            </div>
+        </div>
+     </div>
+
+     <script>
+        function abrirModal(){
+            document.getElementById('modalBackdrop').style.display = 'flex';
+        }
+
+        function cerrarModal(){
+            document.getElementById('modalBackdrop').style.display = 'none';
+        }
+
+        // Cerrar modal al hacer click fuera del contenido
+        document.getElementById('modalBackdrop').addEventListener('click', function(e){
+            if(e.target === this){
+                cerrarModal();
+            }
+        });
+     </script>
+    
+</body>
+</html>

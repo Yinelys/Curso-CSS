@@ -1,0 +1,222 @@
+/* ===== IMPORTAR GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght@400;700&family=Source+Code+Pro:wght@300;400&display=swap');
+
+/* ===== ESTILOS GENERALES ===== */
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+
+.header{
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius:  10px;
+}
+
+.header h1{
+    font-family: 'Playfair Display', serif;
+    font-size:2.5em;
+    margin-bottom: 10px;
+}
+
+.contenedor{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ejercicio {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.ejercicio h2{
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+/* ===== EJERCICIO 1: SISTEMAS DE COLOR ===== */
+.sistemas-color{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.color-hex, .color-rgb, .color-hsl{
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.color-hex{
+    background-color: #e74c3c;  /* COLOR HEX */
+}
+
+.color-rgb{
+    background-color: rgb(46, 204, 113);  /* COLOR RGB */
+}
+
+.color-hsl{
+    background-color: hsl(48, 89%, 50%);  /* COLOR HSL */
+}
+
+/* ===== EJERCICIO 2: GOOGLE FONTS ===== */
+.fuentes-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.fuente-ejemplo{
+    flex:1;
+    min-width: 250px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.fuente-ejemplo h3{
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom:2px solid #eee;
+}
+
+.roboto{
+    font-family: 'Roboto', sans-serif;
+}
+
+.playfair h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+}
+
+.source-code{
+    font-family: 'Source Code Pro', monospace;
+    background-color: #f8f9fa;
+}
+
+/* ===== EJERCICIO 3: PROPIEDADES DE TEXTO ===== */
+.texto-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.texto-ejemplo {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.texto-ejemplo h3{
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+/* Font Weight */
+.peso .light { font-weight: 300; }
+.peso .normal { font-weight: 400; }
+.peso .bold { font-weight: 700; }
+
+/* Line Height */
+.espaciado .compacto { line-height: 1.2; }
+.espaciado .comodo { line-height: 1.8; }
+
+/* Text Transform */
+.transform .uppercase { text-transform: uppercase; }
+.transform .lowercase { text-transform: lowercase; }
+.transform .capitalize { text-transform: capitalize; }
+
+/* ===== EJERCICIO 4: TARJETAS MEJORADAS ===== */
+.tarjetas-mejoradas{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tarjeta-nueva {
+    width: 280px;
+    padding:25px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-nueva:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.tarjeta-nueva h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4em;
+    color:#2c3e50;
+    margin-bottom: 15px;
+}
+
+.tarjeta-nueva p{
+    color: #7f8c8d;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.tarjeta-nueva .precio{
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+.btn-comprar{
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-comprar:hover{
+    background: linear-gradient(135deg, #2980b9, #3498db);
+    transform: scale(1.02);
+}
+
+.tarjeta-nueva.oferta {
+    border: 2px solid #e74c3c;
+    background: linear-gradient(135deg, #fff, #ffeaa7);
+}
+
+.tarjeta-nueva.oferta .precio{
+    color: #c0392b;
+}

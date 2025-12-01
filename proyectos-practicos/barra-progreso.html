@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barra de Progreso Animada</title>
+    <link rel="stylesheet" href="componentes.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Barra de Progreso Animada</h1>
+        <p>Ejemplo práctico de position: relative + absolute para indicadores</p>
+        
+        <div class="progreso-container">
+            <h3>Progreso de Carga</h3>
+            <div class="barra-progreso">
+                <div class="progreso" id="progresoFill"></div>
+                <span class="porcentaje" id="porcentajeText">0%</span>
+            </div>
+            
+            <div class="controles-progreso">
+                <button class="btn btn-primary" onclick="iniciarProgreso()">
+                    ▶️ Iniciar Progreso
+                </button>
+                <button class="btn btn-secondary" onclick="reiniciarProgreso()">
+                    🔄 Reiniciar
+                </button>
+            </div>
+        </div>
+
+        <div class="progreso-container">
+            <h3>Habilidades Técnicas</h3>
+            
+            <div class="skill-item">
+                <span class="skill-name">HTML/CSS</span>
+                <div class="barra-progreso">
+                    <div class="progreso skill-html"></div>
+                    <span class="porcentaje">90%</span>
+                </div>
+            </div>
+            
+            <div class="skill-item">
+                <span class="skill-name">JavaScript</span>
+                <div class="barra-progreso">
+                    <div class="progreso skill-js"></div>
+                    <span class="porcentaje">75%</span>
+                </div>
+            </div>
+            
+            <div class="skill-item">
+                <span class="skill-name">Diseño UX/UI</span>
+                <div class="barra-progreso">
+                    <div class="progreso skill-design"></div>
+                    <span class="porcentaje">85%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function iniciarProgreso(){
+            const progreso = document.getElementById('progresoFill');
+            const porcentaje = document.getElementById('porcentajeText');
+            let width = 0;
+
+            const interval = setInterval(() =>{
+                if(width >= 100){
+                    clearInterval(interval);
+                } else{
+                    width++;
+                    progreso.style.width = width + '%';
+                    porcentaje.textContent = width + '%';
+                }
+            }, 30);
+        }
+
+        function reiniciarProgreso(){
+            const progreso = document.getElementById('progresoFill');
+            const porcentaje = document.getElementById('porcentajeText');
+            progreso.style.width = '0%';
+            porcentaje.textContent = '0%';
+        }
+    </script>
+    
+</body>
+</html>

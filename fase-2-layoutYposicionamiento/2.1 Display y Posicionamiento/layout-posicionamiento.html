@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display y Posicionamiento</title>
+    <link rel="stylesheet" href="layout-posicionamiento.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Display y Posicionamiento</h1>
+        <p>Aprendiendo a controlar la ubicación de elementos</p>
+    </header>
+
+    <main class="contenedor">
+        <!-- EJERCICIO 1: DISPLAY -->
+         <section class="ejercicio">
+            <h2>Ejercicio 1: Propiedad Display</h2>
+
+            <div class="explicacion">
+                <p>Controla cómo se muestra un elemento en el flujo del documento.</p>
+            </div>
+
+            <div class="Display-container">
+                <h3>Display: Block</h3>
+                <div class="bloque-ejemplo">Bloque 1</div>
+                <div class="bloque-ejemplo">Bloque 2</div>
+                <p>Los elementos block ocupan todo el ancho disponible y se apilan verticalmente.</p>
+
+                <h3>Display: Inline</h3>
+                <span class="Inline-ejemplo">Inline 1</span>
+                <span class="Inline-ejemplo">Inline 2</span>
+                <span class="Inline-ejemplo">Inline 3</span>
+                <p>Los elementos inline solo ocupan el espacio necesario y se alinean horizontalmente.</p>
+                
+                <h3>Display: Inline-Block</h3>
+                <div class="Inline-Block-ejemplo">Inline-Block 1</div>
+                <div class="Inline-Block-ejemplo">Inline-Block 2</div>
+                <div class="Inline-Block-ejemplo">Inline-Block 3</div>
+                <p>Comportamiento inline pero con propiedades de block (margin, padding, width).</p>
+            </div>
+         </section>
+
+         <!-- EJERCICIO 2: POSITION RELATIVE -->
+          <section class="ejercicio">
+            <h2>Ejercicio 2: Position Relative</h2>
+
+            <div class="explicacion">
+                <p>Se posiciona relativo a su posición normal en el flujo.</p>
+            </div>
+
+            <div class="Relative-container">
+                <div class="caja caja-normal">Posición Normal</div>
+                <div class="caja caja-relative">Relative (top: 20px, left: 30px)</div>
+                <div class="caja caja-normal">Siguiente Elemento</div>
+            </div>
+          </section>
+
+            <!-- EJERCICIO 3: POSITION ABSOLUTE -->
+            <section class="ejercicio">
+             <h2>Ejercicio 3: Position Absolute</h2>
+
+             <div class="explicacion">
+                <p>Se posiciona relativo al contenedor más cercano con position relative/absolute.</p>
+             </div>
+             
+             <div class="absolute-container">
+                <div class="caja caja-absolute">Absolute (top: 10px, right: 10px)</div>
+
+                <p>Este contenedor tiene position: relative para que el elemento absolute se posicione dentro de él.</p>
+             </div>
+            </section>
+
+            <!-- EJERCICIO 4: POSITION FIXED -->
+             <section class="ejercicio">
+                <h2>Ejercicio 4: Position Fixed</h2>
+
+                <div class="explicacion">
+                    <p>Se posiciona relativo a la ventana del navegador (viewport) y permanece fijo al hacer scroll.</p>
+                </div>
+
+                <div class="fixed-container">
+                    <div class="caja caja-fixed">Fixed (bottom: 20px, right: 20px)</div>
+                    <p>Este elemento permanece fijo aunque hagas scroll.</p>
+                </div>
+             </section>
+
+             <!-- EJERCICIO 5: Z-INDEX -->
+              <section class="ejercicio">
+                <h2>Ejercicio 5: Z-Index</h2>
+
+
+                <div class="explicacion">
+                    <p>Controla el orden de apilamiento de elementos superpuestos.</p>
+                </div>
+
+                <div class="zindex-container">
+                    <div class="capa capa-1">Capa 1 (z-index: 1)</div>
+                    <div class="capa capa-2">Capa 2 (z-index: 2)</div>
+                    <div class="capa capa-3">Capa 3 (z-index: 3)</div>
+                </div>
+              </section>
+
+             <!-- EJERCICIO 6: APLICACIÓN PRÁCTICA --> 
+              <section class="ejercicio">
+                <h2>Ejercicio 6: Componente Real - Tarjeta de Producto con Badge</h2>
+
+                <div class="explicacion">
+                    <p>Combinamos position relative + absolute para crear elementos superpuestos</p>
+                </div>
+
+                <div class="productos-reales">
+                    <div class="producto-card">
+                        <div class="badge-nuevo">NUEVO</div>
+                        <img src="/img/Apple-iPhone-15-Pink.webp" class="producto-imagen">
+                        <h3>iPhone 15 Pro</h3>
+                        <p class="precio">$999.99</p>
+                        <button class="btn-comprar">Comprar</button>
+                    </div>
+
+                    <div class="producto-card">
+                        <div class="badge-oferta">-20%</div>
+                        <img src="/img/mcAir.jpg" class="producto-imagen">
+                        <h3>MacBook Air</h3>
+                        <p class="precio">$1,199.99 <span class="precio-antiguo">$1,499.99</span></p>
+                        <button class="btn-comprar">Comprar</button>
+                    </div>
+                </div>
+
+              </section>
+    </main>
+    
+</body>
+</html>

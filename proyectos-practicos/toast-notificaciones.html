@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Notificaciones Toast</title>
+    <link rel="stylesheet" href="componentes.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Notificaciones Toast</h1>
+        <p>Ejemplo práctico de position: fixed y z-index</p>
+
+        <div class="botones-container">
+            <button class="btn btn-success" onclick="mostrarToast('success', '¡Operación exitosa!')">✅ Éxito</button>
+            <button class="btn btn-warning" onclick="mostrarToast('warning', 'Advertencia: Revisa los datos')">⚠️ Advertencia</button>
+            <button class="btn btn-error" onclick="mostrarToast('error', 'Error: Algo salió mal')">❌ Error</button>
+            <button class="btn btn-info" onclick="mostrarToast('info', 'Información: Nuevo mensaje')">ℹ️ Información</button>
+        </div>
+
+        <!-- Contenedor para toasts -->
+         <div id="toastContainer"></div>
+    </div>
+
+    <script>
+        function mostrarToast(tipo, mensaje){
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${tipo}`;
+            toast.innerHTML = `
+            <div class="toast-content">
+                <span class="toast-message">${mensaje}</span>
+                <button class="toast-close" onclick="this.parentElement.parentElement.remove()">✖️</button>
+            </div> `;
+
+            document.getElementById('toastContainer').appendChild(toast);
+
+            //Mostrar toast
+            setTimeout(()=> toast.classList.add('mostrar'), 100);
+
+            //Auto-remover despues de 5 segundos
+            setTimeout(()=>{
+                toast.classList.remove('mostrar');
+                setTimeout(()=> toast.remove(), 300);
+            }, 5000);
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,234 @@
+/* === EJERCICIO 2: SELECTORES DE ETIQUETA === */
+
+/* Selector de etiqueta para h1 */
+h1{
+    color:darkblue;
+    text-align:center;
+}
+
+/* Selector de etiqueta para h2 y h3 */
+h2, h3{
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+/* Selector de etiqueta para párrafos */
+p{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #34495e
+}
+/* Selector de etiqueta para listas */
+ul{
+    background-color: #f8f9fa;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+li{
+    color: #27ae60;
+    margin: 5px 0;
+}
+
+/* === EJERCICIO 3: SELECTORES DE CLASE === */
+
+/* Selector de clase para elementos importantes */
+.importante{
+    font-weight: bold;
+    color: #e74c3c;
+    background-color: #ffeaa7;
+    padding: 5px;
+    border-left: 3px solid #e74c3c;
+}
+
+/* Selector de clase para elementos destacados */
+.destacado{
+    background-color: #fff3cd;
+    border: 2px solid #ffeaa7;
+    padding:15px;
+    border-radius: 5px;
+}
+
+/* Selector de clase para artículos */
+.articulo{
+    margin-bottom: 20px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Selector de clase para servicios */
+.servicio{
+    padding: 10px;
+    margin: 10px 0;
+    border-left: 4px solid #3498db;
+    background-color: #ecf0f1
+}
+
+/* === EJERCICIO 4: SELECTORES DE ID === */
+/* Selector de ID para el header */
+#main-header{
+    background-color: #2c3e50;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 0;
+}
+/* Selector de ID para el menú */
+#menu-principal{
+    background-color: #34495e;
+    padding: 15px;
+}
+
+#menu-principal ul{
+    list-style: none;
+    padding:0;
+    margin:0;
+    text-align: center;
+}
+
+#menu-principal li{
+    display:inline;
+    margin-right: 30px;
+}
+
+#menu-principal a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding:5px 10px;
+}
+
+/* Selector de ID para el contenido */
+#contenido-principal{
+    padding:30px;
+    background-color: #ecf0f1;
+    min-height: 400px;
+}
+
+/* Selector de ID para el footer */
+#pie-pagina {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* === EJERCICIO 5: COMBINACIÓN DE SELECTORES === */
+/* Selector para múltiples elementos */
+h1, h2, h3{
+    font-family: 'Arial', sans-serif;
+}
+
+/* Selector descendente - párrafos dentro del contenido principal */
+#contenido-principal p{
+    text-indent: 20px;
+    margin-bottom: 10px;
+}
+/* Selector con clase específica - solo artículos con clase articulo */
+article.articulo{
+    border-left: 4px solid #3498db;
+    padding-left: 20px;
+    background-color: white;
+}
+
+/* Selector para hover en enlaces del menú */
+#menu-principal li a:hover{
+    color: #3498db;
+    background-color: white;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+/* === EJERCICIO FINAL: TARJETA DE PERFIL === */
+/* Selector de ID para la tarjeta */
+#tarjeta-perfil{
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 350px;
+    margin: 30px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: white;
+}
+
+/* Selector de clase para la tarjeta */
+.tarjeta{
+    text-align:center;
+    font-family: Arial, sans-serif;
+}
+
+.foto-perfil{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    border: 4px solid #3498db;
+    margin-bottom: 15px;
+}
+
+.nombre{
+    color: #2c3e50;
+    margin: 10px 0;
+    font-size: 24px;
+}
+
+.titulo{
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.descripcion{
+    color: #34495e;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.habilidades{
+    margin: 20px 0;
+}
+
+.habilidad{
+    display: inline-block;
+    background-color: #ecf0f1;
+    padding: 5px 12px;
+    margin: 3px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #2c3e50;
+}
+
+/* Selector de clase con modificador */
+.habilidad.destacada{
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+}
+
+/* Selector de ID para botón */
+#boton-contacto{
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: backgroun-color 0.3s;
+}
+
+/* Pseudoclase para interacción */
+#boton-contacto:hover{
+    background-color: #c0392b;
+}
+
+/* Selector para párrafos importantes en el footer */
+#pie-pagina .importante{
+    background-color: transparent;
+    border-left: none;
+    color: #ffeaa7;
+    font-size: 14px;
+}
